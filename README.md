@@ -1,8 +1,26 @@
 # Olá, sou Danielle Corrêa
 
-Reúno aqui projetos de **automação de testes**, **APIs Java** e **aplicações web**. Gosto de aprender na prática: entender as regras do problema, transformar cenários em testes e conectar os componentes de um fluxo completo.
+**Tecnologia | Negócios | Projetos & Implantação | Gestão de Processos | Qualidade de Software**
+
+Tenho mais de 12 anos em tecnologia, sendo 9 em testes e qualidade de software. Conecto sistemas, processos e negócio: estruturo QA desde o início e transformo regras de negócio em critérios de validação. Minha atuação inclui testes funcionais, de integração e de APIs REST, validação de dados com SQL e gestão de defeitos.
 
 **[Portfólio e estudos de caso](https://daniellecorrea.github.io/)** · **[LinkedIn](https://www.linkedin.com/in/daniellecorrea/)**
+
+## Experiência em destaque
+
+- **Jaé — Senior Quality Assurance Analyst** (out. 2025 – abr. 2026): estruturação do QA da operação de bilhetagem do Rio de Janeiro e validação de aplicativos, sistemas web e integrações.
+- **Digisystem — Quality Assurance** (dez. 2024 – mar. 2025): estruturação de processos de qualidade no TJ-RJ, padronização de fluxos e suporte a auditorias internas.
+- **Grupo Profarma — Analista Qualidade TI II** (set. 2023 – set. 2024): estruturação de QA na TI corporativa e testes de sistemas de loja e soluções financeiras.
+- **Dock — QA Analyst II** (set. 2019 – jun. 2023): testes de transações financeiras em terminais de pagamento e aplicativos móveis.
+
+Minha trajetória também inclui qualidade em meios de pagamento na **Stefanini Brasil** e implantação de sistemas de gestão hospitalar na **Tecnoarte**. [Ver trajetória profissional](https://daniellecorrea.github.io/#sobre).
+
+## Formação
+
+- **FMP:** pós-graduação em Direito Administrativo e Gestão Pública (mar. 2025).
+- **Faculdade Facint:** pós em QA Teste de Software (dez. 2022 – jan. 2024).
+- **Escola Politécnica da UFRJ:** MBA em Engenharia de Software (EngSoft), 2018–2020.
+- **Universidade Estácio de Sá:** bacharelado em Análise de Sistemas de Computação, 2011–2017.
 
 ## Projetos públicos em destaque
 
