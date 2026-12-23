@@ -21,7 +21,7 @@ Minha trajetória também inclui qualidade em meios de pagamento na **Stefanini 
 
 ## Formação
 
-- **FMP:** pós-graduação em Direito Administrativo e Gestão Pública (em conclusão).
+- **FMP – Fundação Escola Superior do Ministério Público:** Pós-graduação em Direito Administrativo e Gestão Pública (em conclusão).
 - **Faculdade Facint:** pós em QA Teste de Software (dez. 2022 – jan. 2024).
 - **Escola Politécnica da UFRJ:** MBA em Engenharia de Software (EngSoft), 2018–2020.
 - **Universidade Estácio de Sá:** Análise e Desenvolvimento de Sistemas, 2017.
