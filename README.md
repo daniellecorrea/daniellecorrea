@@ -2,7 +2,7 @@
 
 Reúno aqui projetos de **automação de testes**, **APIs Java** e **aplicações web**. Gosto de aprender na prática: entender as regras do problema, transformar cenários em testes e conectar os componentes de um fluxo completo.
 
-**[Ver portfólio e estudos de caso](https://daniellecorrea.github.io/)**
+**[Portfólio e estudos de caso](https://daniellecorrea.github.io/)** · **[LinkedIn](https://www.linkedin.com/in/daniellecorrea/)**
 
 ## Projetos públicos em destaque
 
