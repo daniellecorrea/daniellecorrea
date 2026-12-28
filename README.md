@@ -86,7 +86,7 @@ Medidas direto nos repositórios, com o mesmo método.
 | [productsApi](https://github.com/daniellecorrea/productsApi/tree/aa26f82) | 5 (1) | 1 (0) | 1 (1) | 4 |
 | [produtosApi](https://github.com/daniellecorrea/produtosApi/tree/1e8f2eb) | 1 (1) | 1 (0) | 0 (0) | 2 |
 | [robot-framework](https://github.com/daniellecorrea/robot-framework/tree/a97a1bd) | 1 (1) | 0 (0) | 0 (0) | 1 |
-| [usuarios-api](https://github.com/daniellecorrea/usuarios-api/tree/15f6684) | 11 (3) | 0 (0) | 1 (1) | 16 |
+| [usuarios-api](https://github.com/daniellecorrea/usuarios-api/tree/15f6684) | 11 (3) | 0 (0) | 1 (0) | 16 |
 | [usuariosApi_ij](https://github.com/daniellecorrea/usuariosApi_ij/tree/5afbf91) | 1 (1) | 0 (0) | 0 (0) | 1 |
 <!-- /metrics:table -->
 
