@@ -38,14 +38,39 @@ Minha trajetória também inclui qualidade em meios de pagamento na **Stefanini 
 
 ## Mais estudos de caso
 
-- **Vitrine Smart** — coleta de ofertas, gestão de links de afiliado e publicação em canais de divulgação.
-- **MOVIJ Football Tracker** — agenda e resultados do futebol da FFERJ, com exportação para calendário e confirmação humana das partidas.
-- **Avença** — acompanhamento de contratos e obrigações e conferência de cobranças.
+- **Vitrine Smart** — coleta e classificação de ofertas, links de afiliado e publicação multicanal. A API Python/FastAPI aciona um gateway dedicado Node.js/Baileys para grupos de WhatsApp, com registro de confirmações de entrega. A ponte `vitrine-smart-bridge` oferece contingência para o agendador, separada do gateway.
+- **taskCon** — plataforma de estudos por edital que extrai o conteúdo de PDFs no navegador e ajuda a montar um plano de estudos, com checklist, simulados por peso e caderno de erros. PWA offline-first em HTML, CSS e JavaScript, com PDF.js, sincronização opcional via Node.js e empacotamento Android via Capacitor.
+- **MOVIJ Football Tracker** — protótipo de agenda e resultados da FFERJ, com feed iCalendar e confirmação humana das partidas. O estado fica em memória no protótipo; a integração com PostgreSQL/Supabase está prevista.
+- **Avença** — gestão do ciclo de vida de contratos (CLM), com foco na execução pós-assinatura: obrigações, riscos, indicadores (KPIs) e conferência de cobranças por three-way match. Next.js, React, TypeScript, SQLite local, PostgreSQL para produção e Vitest.
 
-Esses três projetos têm código privado: os resumos técnicos estão no [portfólio](https://daniellecorrea.github.io/).
+Os estudos de caso acima têm código privado; os resumos técnicos estão no [portfólio](https://daniellecorrea.github.io/#projetos).
 
-## Tecnologias nos projetos
+## Métricas em 4 pilares
 
-- **Backend e dados:** Java, Spring Boot, Python, FastAPI, PostgreSQL e RabbitMQ.
-- **Aplicações web:** TypeScript e Next.js.
-- **Testes e automação:** Cypress, Playwright, Cucumber, GitHub Actions e Robot Framework.
+- **Testes:** 39 definições em 20 arquivos no recorte público: 32 métodos JUnit, 6 cenários Gherkin e 1 caso Robot. São declarações no código, não execuções ou taxas de aprovação.
+- **Documentação:** 9 arquivos Markdown próprios e 2 Gherkin no recorte de 16 repositórios públicos não vazios, sem forks ou arquivos de terceiros ou gerados. Há também 12 classes de configuração Swagger, não documentos OpenAPI. Os quatro produtos privados têm um arquivo de notas de versão ou changelog cada.
+- **Estruturação de negócios:** 15 regras de negócio documentadas no taskCon; 1 SIPOC e 13 registros de decisão de arquitetura (ADRs) no Avença; 6 ADRs no MOVIJ; e 4 destinos modelados na Vitrine Smart, sem indicar que todos estão ativos.
+- **Melhoria contínua:** 6 workflows públicos versionados, 5 com comando que inclui fase de testes. Nos cases privados, há 3 workflows de backup (Avença, MOVIJ e Vitrine Smart) e 2 de auditoria diária (MOVIJ e Vitrine Smart). Configuração não comprova execução.
+
+Recortes privados de dezembro de 2026, separados dos números públicos e do trabalho na SouJunior:
+
+| Projeto / commit | Testes (arquivos) | Markdown (em `docs/`) | Workflows (com teste) | Commits / PRs |
+| --- | ---: | ---: | ---: | ---: |
+| taskCon · `d754fbc` | 14 (2) | 7 (2) | 1 (1) | 25 / 5 |
+| Avença · `60cc63f` | 128 (22) | 32 (15) | 3 (1) | 49 / 21 |
+| MOVIJ · `0a7cc57` | 86 (5) | 22 (16) | 4 (2) | 91 / 25 |
+| Vitrine Smart · `843e99f` | 538 (26) | 69 (52) | 5 (2) | 373 / 74 |
+| Ponte da Vitrine Smart · `3a102f5` | 8 (2) | 2 (0) | 3 (1) | 62 / 5 |
+
+O recorte do taskCon exclui os 2 exemplos Android gerados. Markdown próprio não inclui os 48 arquivos de monitoramento da Vitrine Smart nem os 2 do MOVIJ. Commits são alcançáveis no recorte; PRs são os totais por repositório no momento da auditoria. [Ver metodologia e contagens no portfólio](https://daniellecorrea.github.io/#titulo-inventario).
+
+## Domínios & Evolução de conhecimento (2018–2026)
+
+**Domínios de atuação:** QA e automação; APIs, dados e integrações; estruturação de negócios e processos; automação de marketing de afiliados; produtos web offline-first; dados esportivos e agenda.
+
+- **2018–2019 · Fundamentos de testes e automação:** registros de estudo em testes e automação (os repositórios de 2018 estão vazios hoje) e fork de estudo com Ruby, Capybara e Cucumber.
+- **2021–2023 · Programação, dados e sistemas de negócio:** exercício de Kotlin, registros de projetos Java/PostgreSQL e sistema de contas com Spring MVC, JDBC, PostgreSQL e relatórios.
+- **2024–2025 · APIs, integração e QA automatizado:** APIs Java/Spring para produtos e agenda, integração de pedidos e faturamento com RabbitMQ, autenticação JWT e testes com Robot Framework e Cypress/Cucumber.
+- **2026 · Produto, arquitetura e operação:** API de assinaturas e estudos de caso em automação de afiliados, estudos por edital, gestão de contratos e agenda esportiva.
+
+As datas são marcos dos repositórios e não datas de emprego. [Ver domínios e evolução no portfólio](https://daniellecorrea.github.io/#stack).
