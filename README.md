@@ -68,9 +68,9 @@ Medidas direto nos repositórios, com o mesmo método.
 <!-- metrics:table -->
 | Projeto / commit | Testes definidos (arquivos) | Markdown (em `docs/`) | Workflows (com teste) | Commits |
 | --- | ---: | ---: | ---: | ---: |
-| Vitrine Smart · `73c3832` | 549 (29) | 70 (53) | 5 (2) | 380 |
-| Ponte da Vitrine Smart · `bd4fac3` | 10 (2) | 3 (0) | 3 (1) | 66 |
-| MOVIJ Football Tracker · `cb63c1c` | 86 (5) | 23 (17) | 4 (2) | 96 |
+| Vitrine Smart · `129f4d5` | 564 (32) | 70 (53) | 5 (2) | 390 |
+| Ponte da Vitrine Smart · `b4cae5d` | 12 (2) | 3 (0) | 3 (1) | 68 |
+| MOVIJ Football Tracker · `040b037` | 86 (5) | 23 (17) | 4 (2) | 103 |
 | Avença · `60cc63f` | 128 (22) | 32 (15) | 3 (1) | 49 |
 | taskCon · `d754fbc` | 14 (2) | 7 (2) | 1 (1) | 25 |
 | Aprendizado contínuo · `525d604` | 0 (0) | 14 (0) | 0 (0) | 8 |
@@ -96,7 +96,7 @@ Medidas direto nos repositórios, com o mesmo método.
 10.907 envios e 254 falhas registrados (2,28% de falha) em 46 snapshots diários, de 23/10/2026 a 11/12/2026. Canais: Telegram (8.426), WhatsApp (1.490), Instagram (991). 2.378 produtos distintos identificados; 650 envios sem identificador.
 <!-- /metrics:operation -->
 
-[Método, regras de negócio e motivos de cada stack no portfólio](https://daniellecorrea.github.io/#metricas).
+[Método, regras de negócio e motivos de cada stack no portfólio](https://daniellecorrea.github.io/metricas.html).
 
 ## Domínios & Evolução de conhecimento (2018–2026)
 
